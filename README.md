@@ -1,2 +1,60 @@
-# awesome-generative-ui-for-agents
-A curated list of 20 generative UI tools for AI agents - protocols, SDKs and runtimes like AG-UI, A2UI, MCP Apps and OpenUI that let agents stream live interfaces, not just text.
+# 🖥️ Awesome Generative UI for Agents
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents)
+
+A curated list of generative UI tools for AI agents - AG-UI, A2UI, MCP Apps, OpenUI and more protocols, SDKs and runtimes that let AI agents stream live interfaces, not just text.
+
+## Why This List
+
+Generative UI is how an AI agent answers with a working interface - a form, a chart, a card or a whole app surface - instead of a wall of text. This list keeps it simple: 20 generative UI tools for agents, covering the protocols and specs, the frameworks and SDKs, and the components and renderers you need to ship agent-driven interfaces in a real app. Prompt-to-website generators and design tools do not fit this list. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- Protocols and Specs
+- Frameworks and SDKs
+- Components and Renderers
+- Contributing
+- License
+
+## Protocols and Specs
+
+| Tool | What it does |
+| --- | --- |
+| [AG-UI](https://github.com/ag-ui-protocol/ag-ui) | Open, event-based protocol that connects AI agents to user-facing apps with streaming and shared state. |
+| [A2UI](https://github.com/a2ui-project/a2ui) | Open protocol and libraries that let agents send declarative UI that apps render with native components. |
+| [OpenUI](https://github.com/thesysdev/openui) | Open standard for generative UI, built on a compact streaming language with runtimes for React, Vue, Svelte and Angular. |
+| [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview) | MCP extension that lets a tool return an interactive UI surface alongside its result, rendered inside the host app. |
+| [mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) | SDK for serving interactive UI over MCP, the community project that fed into the MCP Apps standard. |
+| [Adaptive Cards](https://github.com/microsoft/AdaptiveCards) | Platform-agnostic JSON card format rendered natively by host apps, a long-standing precursor to agent UI specs. |
+
+## Frameworks and SDKs
+
+| Tool | What it does |
+| --- | --- |
+| [CopilotKit](https://github.com/CopilotKit/CopilotKit) | Frontend stack for in-app AI agents and generative UI across React, Angular, mobile, Slack and Teams. |
+| [assistant-ui](https://github.com/assistant-ui/assistant-ui) | TypeScript and React primitives for AI chat interfaces with a first-class generative UI component vocabulary. |
+| [Tambo](https://github.com/tambo-ai/tambo) | Generative UI SDK for React, purpose-built for streaming AI-generated components. |
+| [Vercel AI SDK](https://github.com/vercel/ai) | TypeScript toolkit for building AI-powered apps and agents, with generative UI from typed tool results. |
+| [json-render](https://github.com/vercel-labs/json-render) | Generative UI framework where AI describes interfaces as structured JSON constrained to your component catalog. |
+| [Hashbrown](https://github.com/liveloveapp/hashbrown) | Framework for building generative user interfaces in Angular and React. |
+| [OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) | Open-source generative UI showcase where agents stream live, sandboxed HTML and SVG interfaces into chat. |
+| [CopilotKit Generative UI](https://github.com/CopilotKit/generative-ui) | Examples of generative UI patterns for AG-UI, A2UI, Open-JSON-UI and MCP Apps. |
+
+## Components and Renderers
+
+| Tool | What it does |
+| --- | --- |
+| [AI Elements](https://github.com/vercel/ai-elements) | Ready-made React components for AI interfaces - message threads, reasoning panels and tool output. |
+| [GPT-Vis](https://github.com/antvis/GPT-Vis) | Visualization components designed for LLM-generated charts and outputs. |
+| [ChatKit](https://github.com/openai/chatkit-js) | Embeddable chat UI framework with streaming, tool visualization and agent-rendered interactive widgets. |
+| [AGenUI](https://github.com/AGenUI/AGenUI) | Native A2UI renderer for iOS, Android and HarmonyOS with high-performance streaming generative UI. |
+| [morphic](https://github.com/miurla/morphic) | AI-powered search engine with a generative UI, a working example of agent-rendered answers. |
+| [Open Intelligent UI](https://github.com/thesysdev/open-intelligent-ui) | Open-source take on intelligent UI where answers stream as interactive maps, photos, charts and working tools. |
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first: one clean line per entry, a real link that loads, and only generative UI tools for AI agents.
+
+## License
+
+[CC0-1.0](LICENSE) - free to use, copy and share.
