@@ -1,12 +1,12 @@
 # 🖥️ Awesome Generative UI for Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-22-blue.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents)
 
 A curated list of generative UI tools for AI agents - AG-UI, A2UI, MCP Apps, OpenUI and more protocols, SDKs and runtimes that let AI agents stream live interfaces, not just text.
 
 ## Why This List
 
-Generative UI is how an AI agent answers with a working interface - a form, a chart, a card or a whole app surface - instead of a wall of text. This list keeps it simple: 22 generative UI tools for agents, covering the protocols and specs, the frameworks and SDKs, and the components and renderers you need to ship agent-driven interfaces in a real app. Prompt-to-website generators and design tools do not fit this list. Each entry is one line: name, what it does, and link.
+Generative UI is how an AI agent answers with a working interface - a form, a chart, a card or a whole app surface - instead of a wall of text. This list keeps it simple: 24 generative UI tools for agents, covering the protocols and specs, the frameworks and SDKs, and the components and renderers you need to ship agent-driven interfaces in a real app. Prompt-to-website generators and design tools do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -39,6 +39,7 @@ Generative UI is how an AI agent answers with a working interface - a form, a ch
 | [Hashbrown](https://github.com/liveloveapp/hashbrown) | Framework for building generative user interfaces in Angular and React. |
 | [OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) | Open-source generative UI showcase where agents stream live, sandboxed HTML and SVG interfaces into chat. |
 | [CopilotKit Generative UI](https://github.com/CopilotKit/generative-ui) | Examples of generative UI patterns for AG-UI, A2UI, Open-JSON-UI and MCP Apps. |
+| [ag-ui-openai-agents](https://www.copilotkit.ai/blog/openai-agents-sdk-agui-compatible) | Adapter that connects Python OpenAI Agents SDK agents to AG-UI frontends like CopilotKit, streaming text, tool calls, shared state and generative UI. |
 
 ## Components and Renderers
 
@@ -52,6 +53,7 @@ Generative UI is how an AI agent answers with a working interface - a form, a ch
 | [Lynx A2UI](https://lynxjs.org/3.9/react/genui/a2ui.html) | A2UI renderer for ReactLynx that streams agent-generated interfaces into native Lynx components with a built-in catalog. |
 | [morphic](https://github.com/miurla/morphic) | AI-powered search engine with a generative UI, a working example of agent-rendered answers. |
 | [Open Intelligent UI](https://github.com/thesysdev/open-intelligent-ui) | Open-source take on intelligent UI where answers stream as interactive maps, photos, charts and working tools. |
+| [a2ui-compose](https://github.com/uny/a2ui-compose) | A2UI renderer for Compose Multiplatform that renders agent-described surfaces as native widgets on Android, iOS, desktop and web. |
 
 ## Contributing
 
