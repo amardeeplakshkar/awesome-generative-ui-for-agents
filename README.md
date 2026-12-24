@@ -1,18 +1,18 @@
 # Awesome Generative UI for Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-26-blue.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents)
 
-A curated list of 26 generative UI tools for AI agents - AG-UI, A2UI, MCP Apps, OpenUI and more protocols, SDKs and runtimes that let AI agents stream live interfaces, not just text. Every entry is verified before listing.
+A curated list of 27 generative UI tools for AI agents - AG-UI, A2UI, MCP Apps, OpenUI and more protocols, SDKs and runtimes that let AI agents stream live interfaces, not just text. Every entry is verified before listing.
 
 ## Why This List
 
-Generative UI is how an AI agent answers with a working interface - a form, a chart, a card or a whole app surface - instead of a wall of text. This list keeps it simple: 26 generative UI tools for agents, covering the protocols and specs, the frameworks and SDKs, and the components and renderers you need to ship agent-driven interfaces in a real app. Prompt-to-website generators and design tools do not fit this list. Each entry is one line: name, what it does, and link.
+Generative UI is how an AI agent answers with a working interface - a form, a chart, a card or a whole app surface - instead of a wall of text. This list keeps it simple: 27 generative UI tools for agents, covering the protocols and specs, the frameworks and SDKs, and the components and renderers you need to ship agent-driven interfaces in a real app. Prompt-to-website generators and design tools do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Protocols and Specs](#protocols-and-specs) - 6 protocols and specs for agent UI
 - [Frameworks and SDKs](#frameworks-and-sdks) - 9 frameworks and SDKs for generative UI
-- [Components and Renderers](#components-and-renderers) - 11 components and renderers for agent UI
+- [Components and Renderers](#components-and-renderers) - 12 components and renderers for agent UI
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -57,6 +57,7 @@ Generative UI is how an AI agent answers with a working interface - a form, a ch
 | [a2ui-compose](https://github.com/uny/a2ui-compose) | A2UI renderer for Compose Multiplatform that renders agent-described surfaces as native widgets on Android, iOS, desktop and web. |
 | [Tesserae.A2UI](https://www.nuget.org/packages/Tesserae.A2UI) | C# renderer for A2UI v1.0 that draws all 18 basic components with two-way data binding. |
 | [Hermes GenUI](https://github.com/sagarmainkar/hermes-genui) | Hermes Agent plugin that answers with interactive charts, tables, plans, calculators and explainers in chat. |
+| [AndroidX A2UI](https://developer.android.com/jetpack/androidx/releases/a2ui) | Google's official Jetpack Compose renderer for A2UI, letting agents stream native Android interfaces from declarative JSON, with no arbitrary code executed. |
 
 ## Related Lists
 
